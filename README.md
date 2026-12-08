@@ -1,24 +1,24 @@
 # ESLint Rules
 
-Конфигурация ESLint для проектов на React и TypeScript. Она проверяет JavaScript, TypeScript, JSX и JSON, сортирует импорты и подсвечивает неиспользуемые импорты.
+An ESLint configuration for React and TypeScript projects. It lints JavaScript, TypeScript, JSX, and JSON, sorts imports, and flags unused imports.
 
-## Подключение
+## Setup
 
-Понадобятся Node.js 22.13+ из ветки 22.x или Node.js 24 и новее, а также pnpm.
+Requires pnpm and either Node.js 22.13 or later in the 22.x series, or Node.js 24 or newer.
 
-В корне проекта установите конфигурацию и ESLint:
+Install the configuration and ESLint from your project root.
 
 ```sh
 pnpm add -D github:khiskam/eslint-rules eslint@^10 @eslint/js@^10
 ```
 
-Создайте `eslint.config.mjs`:
+Create `eslint.config.mjs`.
 
 ```js
 export { default } from "eslint-rules";
 ```
 
-Запустите проверку:
+Run ESLint.
 
 ```sh
 pnpm exec eslint .
